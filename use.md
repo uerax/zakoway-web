@@ -7,7 +7,7 @@
 - **配置驱动架构 (Config-Driven)**：页面视觉与业务数据彻底解耦，后续增加新产品（漫画/小说/社区）、调整线路或开启/关闭广告位，只需编辑 `src/config/site.ts` 配置文件，无需修改排版代码。
 - **现代化暗黑二次元视觉**：高透毛玻璃拟态（Glassmorphism）、微渐变光晕背景、支持明暗主题切换。
 - **SEO 深度优化**：预置 TDK、二次元高频引流关键词、社交分享卡片（Open Graph & Twitter Card）与 Schema 软件结构化微数据。
-- **防失联与备用线路**：内置一键复制官方主线、备用 CDN 线路与官方 TG / GitHub 社区入口。
+- **防失联与备用线路**：内置一键复制官方主线、备用 CDN 线路与官方 TG 社区入口。
 - **原生广告/赞助位预留**：提供与原生卡片融为一体的原生卡片广告位、顶部通告栏及底部赞助商 Logo 墙，均支持独立一键开关。
 
 ---
@@ -121,7 +121,6 @@ showFuturePlaceholder: false,  // 设为 false 隐藏“更多生态正在孵化
 | **`PUBLIC_TOP_NOTICE`** | **顶部紧急通知横幅** | 只要填入文字，**顶部通知栏会自动开启展示**！留空则隐藏 |
 | **`PUBLIC_TOP_NOTICE_URL`** | **顶部通知跳转链接** | 点击通知后跳转的地址 |
 | **`PUBLIC_TELEGRAM_URL`** | **Telegram 社群群聊** | `https://t.me/zakoway_chat` |
-| **`PUBLIC_GITHUB_URL`** | **GitHub 地址** | `https://github.com/uerax` |
 | **`PUBLIC_MASCOT_QUOTES`** | **吉祥物看板娘台词** | 每行一句，或分号隔开 |
 
 > 💡 **小贴士**：

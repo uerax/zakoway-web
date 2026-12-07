@@ -76,7 +76,6 @@ export interface SiteConfig {
   // 官方防失联社群渠道
   socials: {
     telegramUrl: string;
-    githubUrl: string;
     email?: string;
   };
   // 底部赞助商与友情链接
@@ -111,7 +110,6 @@ const envMainUrl = getEnv('PUBLIC_MAIN_URL', 'https://zakoway.com/');
 const envBackupUrl = getEnv('PUBLIC_BACKUP_URL', 'https://bakasine.eu.org/');
 const envAppDownloadUrl = getEnv('PUBLIC_APP_DOWNLOAD_URL', 'https://github.com/uerax/zakoway/releases');
 const envTelegramUrl = getEnv('PUBLIC_TELEGRAM_URL', 'https://t.me/zakoway_chat');
-const envGithubUrl = getEnv('PUBLIC_GITHUB_URL', 'https://github.com/uerax');
 
 const envSiteTitle = getEnv('PUBLIC_SITE_TITLE', '扎口动漫 - 在线播放与客户端下载 ｜ 高清追番·弹幕·视频超分');
 const envSiteDescription = getEnv('PUBLIC_SITE_DESCRIPTION', '扎口动漫 官方发布页与主导航。提供 扎口动漫 Web 网页端在线追番与 Zakoway 多平台客户端下载。支持多视频源聚合、实时弹幕播放、WebGPU 画质超分、智能跳过 OP/ED 与去广告切片，随时获取最新可用域名与更新通道。');
@@ -251,7 +249,6 @@ export const siteConfig: SiteConfig = {
       },
       secondaryActions: [
         { label: '备用线路', url: envBackupUrl },
-        { label: '开源代码', url: 'https://github.com/uerax/Animaku' },
       ],
       mockupImage: '/screenshots/animaku-preview.webp',
     },
@@ -259,12 +256,12 @@ export const siteConfig: SiteConfig = {
       id: 'zakoway',
       name: 'zakoway',
       type: 'app',
-      badge: '客户端',
-      subtext: '更强的兼容性 · 视频超分播放',
-      description: '多平台客户端，比 Web 端有更高的权限，能支持更多的源和视频超分播放。',
+      badge: '非官方客户端',
+      subtext: '社区开发 · 低频维护',
+      description: '由社区开发的非官方多平台客户端，目前处于低频维护状态（日常追番建议优先使用网页端）。相比 Web 端拥有更高权限，支持更多视频源与超分播放。',
       features: [
-        '权限更高，支持更多源',
-        '视频超分播放与画质增强',
+        '社区自发开发，非官方低频维护版本',
+        '权限更高，支持更多源与视频超分播放',
         '手势控光控音与倍速连播'
       ],
       themeColor: '#ff3388',
@@ -306,7 +303,6 @@ export const siteConfig: SiteConfig = {
   // 5. 官方防失联与社群支持
   socials: {
     telegramUrl: envTelegramUrl,
-    githubUrl: envGithubUrl,
   },
 
   // 6. 底部赞助商与友情链接
